@@ -2,7 +2,7 @@
 # Marque Le Bon Contact appliquée sur les sources de RustDesk (licence AGPL-3.0) avant compilation.
 # Exécuté à la racine du dépôt : bash lbc/patch.sh
 set -euo pipefail
-APP="LBC Remote"
+APP="LBC-Remote"   # sans espace : les commandes d'installation Windows (sc, reg, taskkill) ne mettent pas le nom entre guillemets
 COMP="Le Bon Contact"
 SERVER="erp.le-bon.contact"
 KEY="3qM8Ge9UOXI6lq74Gj8WgexvaCWcg9iE6R0173XNtNM="
