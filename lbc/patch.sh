@@ -58,5 +58,6 @@ sed -i -e "s|https://admin.rustdesk.com|${API}|" src/common.rs
 grep -n "RENDEZVOUS_SERVERS\|RS_PUB_KEY" libs/hbb_common/src/config.rs | head -3
 
 # icônes et logo
+python3 -m pip install --quiet pillow
 python3 lbc/icons.py
 echo "marque LBC appliquée"
