@@ -57,6 +57,13 @@ sed -i -e "s|OeVuKk5nlHiXp+APNn0Y3pC1Iwpwn44JGqrQCsWqmBw=|${KEY}|" libs/hbb_comm
 sed -i -e "s|https://admin.rustdesk.com|${API}|" src/common.rs
 grep -n "RENDEZVOUS_SERVERS\|RS_PUB_KEY" libs/hbb_common/src/config.rs | head -3
 
+# couleurs Le Bon Contact (or / bleu marine) : thème, en-tête du gestionnaire de connexion
+sed -i -e "s|Color(0xFF0071FF)|Color(0xFFB98F1F)|" -e "s|Color(0x770071FF)|Color(0x77B98F1F)|" -e "s|Color(0xAA0071FF)|Color(0xAAB98F1F)|" \
+       -e "s|Color(0xFF2C8CFF)|Color(0xFF1A3158)|" -e "s|Color(0xFF00B6F0)|Color(0xFFC9A227)|" flutter/lib/common.dart
+sed -i -e "s|Color(0xff00bfe1)|Color(0xff1A3158)|" -e "s|Color(0xff0071ff)|Color(0xff10213F)|" flutter/lib/desktop/pages/server_page.dart
+grep -n "B98F1F" flutter/lib/common.dart | head -3
+grep -n "10213F" flutter/lib/desktop/pages/server_page.dart | head -2
+
 # icônes et logo
 python3 -m pip install --quiet pillow
 python3 lbc/icons.py

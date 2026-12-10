@@ -8,8 +8,7 @@ for n, s in (('32x32',32),('64x64',64),('128x128',128),('128x128@2x',256)):
 im.resize((512,512), Image.LANCZOS).save('res/mac-icon.png')
 import os
 for dst in ('flutter/assets/logo.png','flutter/assets/icon.png'):
-    if os.path.exists(dst):
-        im.save(dst)
+    im.save(dst)   # créés même s'ils n'existent pas : sinon l'icône SVG RustDesk sert de repli
 print('icones remplacees')
 import shutil
 shutil.copyfile('res/icon.ico', 'flutter/windows/runner/resources/app_icon.ico')
